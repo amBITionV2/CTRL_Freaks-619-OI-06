@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mivra - Women's Health & Accessibility</title>
+    </head>
+<body>
+
+    <header>
+        <h1>Welcome to Mivra</h1>
+        <p>Your accessible companion for women's health.</p>
+    </header>
+
+    <main>
+        <section id="initial-prompt" class="app-section">
+            <h2>Accessibility Check</h2>
+            <p id="prompt-text">Are you visually impaired and require voice input and text-to-speech?</p>
+            
+            <div id="prompt-buttons">
+                <button id="yesBtn" aria-label="Yes, I require voice features">Yes (Voice Mode)</button>
+                <button id="noBtn" aria-label="No, I will use manual input">No (Manual Mode)</button>
+            </div>
+
+            <div style="margin-top: 15px;">
+                <label for="manual-input">Or type your choice:</label>
+                <input type="text" id="manual-input" placeholder="Type Yes or No">
+                <button id="submitManualBtn">Submit</button>
+            </div>
+        </section>
+
+
+        <div id="app-content" style="display: none;">
+
+            <section id="myth-buster" class="app-section">
+                <h2>Myth Buster</h2>
+                <p>Let's check your knowledge on common health myths.</p>
+                <div id="myth-area">
+                    <p id="current-myth">Loading today's myth...</p>
+                    
+                    <div id="myth-input">
+                        <button id="trueBtn" data-answer="true">True</button>
+                        <button id="falseBtn" data-answer="false">False</button>
+                    </div>
+                    
+                    <p id="myth-explanation" style="font-style: italic; margin-top: 10px;"></p>
+                </div>
+            </section>
+
+            <hr>
+
+            <section id="period-tracker" class="app-section">
+                <h2>Period Tracker</h2>
+                <p id="tracker-instructions">
+                    To log a cycle or symptom, use the form below. 
+                    <span class="voice-hint" style="display:none;">If in voice mode, say 'Log today's date and the symptom'.</span>
+                </p>
+
+                <div id="log-form">
+                    <label for="date-input">Date:</label>
+                    <input type="date" id="date-input" required>
+                    
+                    <label for="symptom-input" style="margin-left: 10px;">Symptom/Flow:</label>
+                    <input type="text" id="symptom-input" placeholder="e.g., Heavy flow, cramps">
+                    
+                    <button id="logBtn">Log Entry</button>
+                    
+                    <p id="log-status" style="margin-top: 5px;"></p>
+                </div>
+
+                <div id="history-display" style="margin-top: 20px;">
+                    <h3>Recent Entries:</h3>
+                    <ul id="entry-list">
+                        <li>(Entries will appear here)</li>
+                    </ul>
+                </div>
+            </section>
+
+            <hr>
+
+            <section id="chatbot" class="app-section">
+                <h2>Mivra Chatbot</h2>
+                <p id="chat-instructions">Ask a simple health question below.</p>
+
+                <div id="chat-window">
+                    <div id="chat-output"></div>
+                    
+                    <input type="text" id="chat-input" placeholder="Type your question..." aria-label="Chatbot question input">
+                    <button id="chatSendBtn" aria-label="Send question">Send</button>
+                    <button id="voiceChatBtn" style="display: none;" aria-label="Start voice input for question">🎤 Voice Input</button>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Mivra Hackathon Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

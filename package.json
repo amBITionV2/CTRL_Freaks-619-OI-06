@@ -1,0 +1,22 @@
+{
+  "name": "mivra",
+  "version": "1.0.0",
+  "description": "It's a period tracker and myth buster that can be used by all including visually impaired",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/amBITionV2/CTRL_Freaks-619-OI-06.git"
+  },
+  "author": "CTRL Freaks",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/amBITionV2/CTRL_Freaks-619-OI-06/issues"
+  },
+  "homepage": "https://github.com/amBITionV2/CTRL_Freaks-619-OI-06#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
